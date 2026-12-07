@@ -1,8 +1,9 @@
 // 加入主畫面＋離線可用。network-first＋同源快取備援，不快取跨網域請求。
-const CACHE_NAME = 'social-editor-sim-v3';
+const CACHE_NAME = 'social-editor-sim-v4';
 const SHELL_FILES = [
   './',
   './index.html',
+  './feedback.js',
   './data.js',
   './watermark.js',
   './app.js',
